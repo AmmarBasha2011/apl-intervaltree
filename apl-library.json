@@ -1,0 +1,20 @@
+{
+  "name": "intervaltree",
+  "package": "intervaltree",
+  "version": "1.0.0",
+  "title": "مكتبة intervaltree — أشجار الفترات للغة APL",
+  "description": "أشجار الفترات. كلمات عربية للغة APL تلف حزمة intervaltree.",
+  "entry": "intervaltree_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "intervaltree"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "intervaltree"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-intervaltree"
+}
